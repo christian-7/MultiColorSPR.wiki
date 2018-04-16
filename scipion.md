@@ -6,7 +6,20 @@ This package provides a small MATLAB interface to reconstruction routines provid
 
 1. You will need to follow the instructions to download and install Scipion 1.2 as detailed at https://github.com/I2PC/scipion/wiki/How-to-Install. Note that, at the time of this writing in April, 2018, Windows was not a supported operating system for Scipion.
 
-2. Once installed, add the following code to either an existing startup.m file or create a new one:
+2. Navigate to the root Scipion folder and install the necessary EM packages using this command:
+
+```
+./scipion install \
+    chimera \
+    ctffind \
+    ctffind4 \
+    eman \
+    frealign \
+    relion \
+    spider
+```
+
+3. Once installed, add the following code to either an existing startup.m file or create a new one:
 
 ```
 %% User configuration
@@ -30,13 +43,13 @@ env.scipionPairedTemplate = fullfile(srcPath, '+em', ...
 clear
 ```
 
-3. Edit the lines defining the `spartanPath` and `scipionPath` variables to point to the root directory for this software project and Scipion, respectively.
+4. Edit the lines defining the `spartanPath` and `scipionPath` variables to point to the root directory for this software project and Scipion, respectively.
 
-4. Save the file. On Linux, startup.m files are often placed in /home/USER/Documents/MATLAB, but you may need to verify this for your own particular machine. (See https://ch.mathworks.com/help/matlab/matlab_env/add-folders-to-matlab-search-path-at-startup.html#btpajlr for more information.)
+5. Save the file. On Linux, startup.m files are often placed in /home/USER/Documents/MATLAB, but you may need to verify this for your own particular machine. (See https://ch.mathworks.com/help/matlab/matlab_env/add-folders-to-matlab-search-path-at-startup.html#btpajlr for more information.)
 
-5. Restart MATLAB for the changes to take effect.
+6. Restart MATLAB for the changes to take effect.
 
-6. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This creates a structure containing the information you just specified about Spartan and Scipion. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted.
+7. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This returns a structure containing the information you just specified and assigns it to `env`. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted. If you change the values of the structure's fields, the changes will remain until MATLAB is closed and restarted.
 
 ## Option 2: Docker image
 
