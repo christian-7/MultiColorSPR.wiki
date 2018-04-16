@@ -26,11 +26,17 @@ env.spartanPath = spartanPath;
 env.scipionPath = scipionPath;
 env.scipionPairedTemplate = fullfile(srcPath, '+em', ...
                                      'scipion_paired_workflow.json');
+
+clear
 ```
 
 3. Edit the lines defining the `spartanPath` and `scipionPath` variables to point to the root directory for this software project and Scipion, respectively.
 
 4. Save the file. On Linux, startup.m files are often placed in /home/USER/Documents/MATLAB, but you may need to verify this for your own particular machine. (See https://ch.mathworks.com/help/matlab/matlab_env/add-folders-to-matlab-search-path-at-startup.html#btpajlr for more information.)
+
+5. Restart MATLAB for the changes to take effect.
+
+6. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This creates a structure containing the information you just specified about Spartan and Scipion. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted.
 
 ## Option 2: Docker image
 
