@@ -4,8 +4,8 @@
 
 ***
 
-**Installation and Setup**
-* [Scipion](https://github.com/christian-7/MultiColorSPR/wiki/scipion)
+**General**
+* [Installation and Setup](https://github.com/christian-7/MultiColorSPR/wiki/setup)
 
 ***
 
