@@ -4,6 +4,11 @@
 
 ***
 
+**Installation and Setup**
+* [Scipion](https://github.com/christian-7/MultiColorSPR/wiki/scipion)
+
+***
+
 **Channel Registration**
 * [Affine](https://github.com/christian-7/MultiColorSPR/wiki/) 
 * [DC](https://github.com/christian-7/MultiColorSPR/wiki/)
