@@ -1,4 +1,34 @@
-# Setup and install Scipion (optional)
+# Install Spartan
+
+The installation of Spartan consists of downloading the source code and creating/appending to a startup.m file so that MATLAB knows where to find Spartan automatically.
+
+1. Download and unpack the source code, making note of the root Spartan folder.
+
+2. Add the following lines to a file named startup.m and place it in MATLAB's startup folder on your system. On Linux, startup.m files are often placed in /home/USER/Documents/MATLAB, but you may need to verify this for your own particular machine. (See https://ch.mathworks.com/help/matlab/matlab_env/add-folders-to-matlab-search-path-at-startup.html#btpajlr for more information.)
+
+```
+%% User configuration
+%
+spartanPath = fullfile('/', 'home', 'laboleb', 'src', 'MultiColorSPR');
+srcPath = fullfile(spartanPath, 'functions');
+
+addpath(spartanPath);
+addpath(srcPath);
+
+%% Initialize the environment
+% 
+env = utils.SpartanEnv.getEnvironment();
+
+env.spartanPath = spartanPath;
+                                 
+clear
+```
+
+3. Save the file and restart MATLAB.
+
+4. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This returns a structure containing the information you just specified and assigns it to `env`. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted. If you change the values of the structure's fields, the changes will remain until MATLAB is closed and restarted.
+
+# Install Scipion (optional)
 
 This package provides a small MATLAB interface to reconstruction routines provided by Scipion. The purpose of this interface is to conveniently setup and run single and multiparticle reconstruction workflows that are known to work for super-resolution microscopy. There are two options available in this interface. One uses an installation of Scipion that you have already installed yourself; the second uses [Docker](https://www.docker.com/) to download and launch a prebuilt version from DockerHub. If you already have Docker installed, then this will likely be the easiest approach.
 
@@ -19,7 +49,7 @@ This package provides a small MATLAB interface to reconstruction routines provid
     spider
 ```
 
-3. Once installed, append the following code to your startup.m file. This step assumes you already have a setup.m file for Spartan:
+3. Once installed, append the following code to your startup.m file. This step assumes you already have a setup.m file for Spartan as described above:
 
 ```
 %% Scipion configuration
@@ -38,7 +68,7 @@ clear
 
 4. Edit the line defining the `scipionPath` variable to point to the root directory for Scipion, respectively.
 
-5. Save the file. On Linux, startup.m files are often placed in /home/USER/Documents/MATLAB, but you may need to verify this for your own particular machine. (See https://ch.mathworks.com/help/matlab/matlab_env/add-folders-to-matlab-search-path-at-startup.html#btpajlr for more information.)
+5. Save the file.
 
 6. Restart MATLAB for the changes to take effect.
 
