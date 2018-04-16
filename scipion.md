@@ -1,4 +1,4 @@
-# Setup and install Scipion
+# Setup and install Scipion (optional)
 
 This package provides a small MATLAB interface to reconstruction routines provided by Scipion. The purpose of this interface is to conveniently setup and run single and multiparticle reconstruction workflows that are known to work for super-resolution microscopy. There are two options available in this interface. One uses an installation of Scipion that you have already installed yourself; the second uses [Docker](https://www.docker.com/) to download and launch a prebuilt version from DockerHub. If you already have Docker installed, then this will likely be the easiest approach.
 
