@@ -48,7 +48,7 @@ clear
 
 1. Install Docker for your system by following the instructions [here](https://docs.docker.com/install/). On Linux, ensure that your user account has access to the Docker daemon by adding it to the docker group as described [here](https://docs.docker.com/install/linux/linux-postinstall/).
 
-2.  
+2. Docker should automatically download and launch the Scipion container the next time you launch a Docker-based Scipion workflow.
 
 # What is Scipion?
 
