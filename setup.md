@@ -24,9 +24,11 @@ env.spartanPath = spartanPath;
 clear
 ```
 
-3. Save the file and restart MATLAB.
+3. Replace the `spartPath` variable with the path to the Spartan root directory.
 
-4. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This returns a structure containing the information you just specified and assigns it to `env`. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted. If you change the values of the structure's fields, the changes will remain until MATLAB is closed and restarted.
+4. Save the file and restart MATLAB.
+
+5. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This returns a structure containing the information you just specified and assigns it to `env`. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted. If you change the values of the structure's fields, the changes will remain until MATLAB is closed and restarted.
 
 # Install Scipion (optional)
 
