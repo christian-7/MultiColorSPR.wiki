@@ -19,31 +19,24 @@ This package provides a small MATLAB interface to reconstruction routines provid
     spider
 ```
 
-3. Once installed, add the following code to either an existing startup.m file or create a new one:
+3. Once installed, append the following code to your startup.m file. This step assumes you already have a setup.m file for Spartan:
 
 ```
-%% User configuration
+%% Scipion configuration
 %
-spartanPath = fullfile('/', 'path', 'to', 'spartan', 'source');
-srcPath = fullfile(spartanPath, 'functions');
 scipionPath = fullfile('/', 'path', 'to', 'scipion', 'source');
 
-addpath(spartanPath);
-addpath(srcPath);
-
-%% Initialize the environment
+%% Initialize the Scipion environment
 % 
 env = utils.SpartanEnv.getEnvironment();
-
-env.spartanPath = spartanPath;
 env.scipionPath = scipionPath;
-env.scipionPairedTemplate = fullfile(srcPath, '+em', ...
+env.scipionPairedTemplate = fullfile(env.spartanPath, 'functions', '+em', ...
                                      'scipion_paired_workflow.json');
 
 clear
 ```
 
-4. Edit the lines defining the `spartanPath` and `scipionPath` variables to point to the root directory for this software project and Scipion, respectively.
+4. Edit the line defining the `scipionPath` variable to point to the root directory for Scipion, respectively.
 
 5. Save the file. On Linux, startup.m files are often placed in /home/USER/Documents/MATLAB, but you may need to verify this for your own particular machine. (See https://ch.mathworks.com/help/matlab/matlab_env/add-folders-to-matlab-search-path-at-startup.html#btpajlr for more information.)
 
