@@ -6,6 +6,17 @@ Spartan provides convenience wrappers around some popular single particle recons
 
 This section assumes that you have setup Scipion to work with Spartan as described in [the installation section](https://github.com/christian-7/MultiColorSPR/wiki/setup#install-scipion-optional).
 
+### Basic commands
+
+```
+% Launches the Scipion manager from your native installation.
+em.ScipionWorkflow.launchNativeManager();
+
+
+% Launches the Scipion manager from your Docker installation.
+em.ScipionWorkflow.launchDockerManager();
+```
+
 ### Paired particle analyses
 
 The purpose of a paired particle analysis is to reconstruct two different protein densities, one known as a reference and the other a protein-of-interest (POI). The inputs for this analysis include:
