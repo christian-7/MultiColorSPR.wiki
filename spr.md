@@ -8,13 +8,18 @@ This section assumes that you have setup Scipion to work with Spartan as describ
 
 ### Basic commands
 
+MATLAB commands:
 ```
 % Launches the Scipion manager from your native installation.
 em.ScipionWorkflow.launchNativeManager();
 
-
 % Launches the Scipion manager from your Docker installation.
 em.ScipionWorkflow.launchDockerManager();
+```
+Shell commands:
+```
+# Display the location (mountpoint) of the Docker ScipionUserData folder.
+docker volume inspect ScipionUserData
 ```
 
 ### Paired particle analyses
