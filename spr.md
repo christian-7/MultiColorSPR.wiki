@@ -41,7 +41,7 @@ swf.launchWorkflow();
 
 If you choose to use a Docker image for Scipion, then you will only need Docker installed. Once you run `swf.launchWorkflow()`, the Scipion image will download if you do not already have it. (Note: it's approximately 8 GB).
 
-``
+```
 %% Create and initialize the Scipion wrapper
 %
 dataDir = fullfile('/', 'home', 'laboleb', 'src', 'sparta', 'test_data');
