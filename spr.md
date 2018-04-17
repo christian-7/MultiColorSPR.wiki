@@ -39,7 +39,7 @@ swf.launchWorkflow();
 
 #### Launch a Scipion analysis workflow via Docker
 
-If you choose to use a Docker image for Scipion, then you will only need Docker installed. Once you run `swf.launchWorkflow()`, the Scipion image will download if you do not already have it. (Note: it's approximately 8 GB).
+If you choose to use a Docker image for Scipion, then you will only need Docker installed. Once you run `swf.launchWorkflow()`, the Scipion image will download if you do not already have it. (Note: it's approximately 8 GB, so it may take a while to start the first time you run it.).
 
 ```
 %% Create and initialize the Scipion wrapper
