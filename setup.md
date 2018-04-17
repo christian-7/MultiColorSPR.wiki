@@ -24,7 +24,7 @@ env.spartanPath = spartanPath;
 clear
 ```
 
-3. Replace the `spartPath` variable with the path to the Spartan root directory.
+3. Replace the `spartanPath` variable with the path to the Spartan root directory. You can either write it as an absolute string or use the [fullfile method](https://ch.mathworks.com/help/matlab/ref/fullfile.html) as show above.
 
 4. Save the file and restart MATLAB.
 
