@@ -56,12 +56,17 @@ This package provides a small MATLAB interface to reconstruction routines provid
 ```
 %% Scipion configuration
 %
-scipionPath = fullfile('/', 'path', 'to', 'scipion', 'source');
-
-%% Initialize the Scipion environment
-% 
 env = utils.SpartanEnv.getEnvironment();
+
+% The Scipion root folder
+scipionPath = fullfile('/', 'path', 'to', 'scipion', 'source');
 env.scipionPath = scipionPath;
+
+% Path to the ScipionUserData folder.
+userData = fullfile('/', 'home', 'laboleb', 'ScipionUserData');
+env.scipionUserDataPath = userData;
+
+% Project template saved as part of Spartan
 env.scipionPairedTemplate = fullfile(env.spartanPath, 'functions', '+em', ...
                                      'scipion_paired_workflow.json');
 
