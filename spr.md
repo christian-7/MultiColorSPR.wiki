@@ -83,6 +83,8 @@ To use Chimera, you need to have installed and configured it as described in [th
 
 ### Basic commands
 ```
+
+MATLAB commands:
 % Fits the volume data in map1 into the data in map2.
 % map1 and map2 are strings containing the paths to the volume files.
 em.ChimeraWorkflow.fitInMap(map1, map2);
