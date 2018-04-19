@@ -6,6 +6,7 @@
 
 **General**
 * [Installation and Setup](https://github.com/christian-7/MultiColorSPR/wiki/setup)
+** Test
 * [SPR Software Integration](https://github.com/christian-7/MultiColorSPR/wiki/spr)
 
 ***
