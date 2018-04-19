@@ -63,7 +63,7 @@ scipionPath = fullfile('/', 'path', 'to', 'scipion', 'source');
 env.scipionPath = scipionPath;
 
 % Path to the ScipionUserData folder.
-userData = fullfile('/', 'home', 'laboleb', 'ScipionUserData');
+userData = fullfile('/', 'path', 'to', 'ScipionUserData');
 env.scipionUserDataPath = userData;
 
 % Project template saved as part of Spartan
@@ -85,7 +85,17 @@ clear
 
 1. Install Docker for your system by following the instructions [here](https://docs.docker.com/install/). On Linux, ensure that your user account has access to the Docker daemon by adding it to the docker group as described [here](https://docs.docker.com/install/linux/linux-postinstall/).
 
-2. Docker should automatically download and launch the Scipion container the next time you launch a Docker-based Scipion workflow. Once downloaded, you will not need to download the image again unless you delete it from your saved Docker images.
+2. Create a directory for Scipion user data if it doesn't already exist and add these lines to your startup.m file.
+
+```
+% Path to the ScipionUserData folder.
+userData = fullfile('/', 'path', 'to', 'ScipionUserData');
+env.scipionUserDataPath = userData;
+```
+
+The ScipionUserData folder will live on your host file system so that the data is accessible even when the Docker Scipion container is not running. If you already added this variable to startup.m for a native Scipion install as described above, then you do not need to repeat this step. 
+
+3. Docker should automatically download and launch the Scipion container the next time you launch a Docker-based Scipion workflow. Once downloaded, you will not need to download the image again unless you delete it from your saved Docker images.
 
 ## What is Scipion?
 
