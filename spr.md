@@ -1,4 +1,4 @@
-# Single Particle Reconstruction
+# Single Particle Reconstruction Software
 
 Spartan provides convenience wrappers around some popular single particle reconstruction software packages. These allow you to easily leverage the capabilities of external packages from within Spartan's MATLAB workspace.
 
@@ -75,4 +75,13 @@ swf = em.ScipionWorkflow(projectName, pairedAnalysis, montageRefPath, ...
 %% Launch Scipion with the two-protein workflow
 %
 swf.launchWorkflow();
+```
+
+## Chimera
+
+### Basic commands
+```
+% Fits the volume data in map1 into the data in map2.
+% map1 and map2 are strings containing the paths to the volume files.
+em.ChimeraWorkflow.fitInMap(map1, map2);
 ```
