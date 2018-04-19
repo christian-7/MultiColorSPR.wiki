@@ -118,3 +118,43 @@ env.chimeraPath = chimeraPath;
 chimeraScriptsPath = fullfile(spartanPath, 'files', 'python');
 env.chimeraScriptsDir = chimeraScriptsPath;
 ```
+
+# Example of a complete startup.m file
+
+```
+%% User configuration
+% This would occur in the GUI or an init script and contains the minimum
+% amount of information required to run Scipion inside Spartan.
+
+spartanPath = fullfile('/', 'path', 'to', 'Spartan');
+srcPath = fullfile(spartanPath, 'functions');
+
+
+addpath(spartanPath);
+addpath(srcPath);
+
+%% Initialize the environment
+% Spartan only environment variables are specified here.
+
+env = utils.SpartanEnv.getEnvironment();
+env.spartanPath = spartanPath;
+
+%% Scipion environment variables
+scipionPath = fullfile('/', 'path', 'to', 'scipion');
+env.scipionPath = scipionPath;
+
+userData = fullfile('/', 'path', 'to', 'ScipionUserData');
+env.scipionUserDataPath = userData;
+env.scipionPairedTemplate = fullfile(srcPath, '+em', ...
+                                     'scipion_paired_workflow.json');
+                                 
+%% Chimera environment variables
+
+chimeraPath = fullfile('/', 'path', 'to', 'chimera');
+env.chimeraPath = chimeraPath;
+
+chimeraScriptsPath = fullfile(spartanPath, 'files', 'python');
+env.chimeraScriptsDir = chimeraScriptsPath;
+                                 
+clear
+```
