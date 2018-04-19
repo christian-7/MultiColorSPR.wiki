@@ -51,7 +51,7 @@ This package provides a small MATLAB interface to reconstruction routines provid
     spider
 ```
 
-3. Once installed, append the following code to your startup.m file. This step assumes you already have a setup.m file for Spartan as described above:
+3. Once installed, append the following code to your startup.m file. This step assumes you already have a startup.m file for Spartan as described above:
 
 ```
 %% Scipion configuration
@@ -82,8 +82,24 @@ clear
 
 2. Docker should automatically download and launch the Scipion container the next time you launch a Docker-based Scipion workflow. Once downloaded, you will not need to download the image again unless you delete it from your saved Docker images.
 
-# What is Scipion?
+## What is Scipion?
 
 According to the [Scipion website](http://scipion.i2pc.es/):
 
 > Scipion is an image processing framework to obtain 3D models of macromolecular complexes using Electron Microscopy.
+
+# Install Chimera (optional)
+
+1. Download and install Chimera by following the instructions here: https://www.cgl.ucsf.edu/chimera/download.html. Make note of the installation directory.
+
+2. Add the following lines to your startup.m file (assuming you already created one and configured Spartan with it as described above):
+
+```
+%% Chimera environment variables
+
+chimeraPath = fullfile('path', 'to', 'chimera', 'installation', 'directory);
+env.chimeraPath = chimeraPath;
+
+chimeraScriptsPath = fullfile(spartanPath, 'files', 'python');
+env.chimeraScriptsDir = chimeraScriptsPath;
+```
