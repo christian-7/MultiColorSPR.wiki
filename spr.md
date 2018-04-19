@@ -77,13 +77,13 @@ swf.launchWorkflow();
 
 ### Retrieve paths to volume data files
 
-Files containing volume data are sometimes difficult to find in Scipion's project folders, so the `getVolume()` convenience method was created. To find the reference protein volume data from a project named *2017-12-01_Cep152_Cep164* and that was generated during a Scipion paired protein analysis protocol, type:
+Files containing volume data are sometimes difficult to find in Scipion's project folders, so the `getVolume()` convenience method was created. To find the volume data from a project named *2017-12-01_Cep152_Cep164* and that was generated during a Scipion paired protein analysis protocol, type:
 
 ```
 filenameRef = em.ScipionWorkflow.getVolumeNative('2017-12-01_Cep152_Cep164', 'ref', 557);
 filenamePoi = em.ScipionWorkflow.getVolumeNative('2017-12-01_Cep152_Cep164', 'poi', 713);
 ```
-Here, the numbers 557 and 713 refer to the ID numbers of the Scipion protocols that generated the data. In general, these will be different for every project.
+Here, the numbers 557 and 713 refer to the ID numbers of the Scipion protocols that generated the data. In general, these will be different for every project. `ref` and `poi` refer to the reference protein and the protein of interest, respectively.
 
 ## Chimera
 
