@@ -96,4 +96,8 @@ MATLAB commands:
 % Fits the volume data in map1 into the data in map2.
 % map1 and map2 are strings containing the paths to the volume files.
 em.ChimeraWorkflow.fitInMap(map1, map2);
+
+% Translates the volume data in mapPath relative to the volume data in
+% mapPathFixed by amounts x, y, and z.
+em.ChimeraWorkflow.transformCoordinates(mapPath, mapPathFixed, x, y, z);
 ```
