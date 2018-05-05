@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/christian-7/MultiColorSPR/wiki/)
+* [Home](https://github.com/christian-7/MultiColorSPR/wiki/SPARTAN-Documentation)
 
 ***
 **General**
@@ -9,7 +9,7 @@
 ***
 
 **Image Registration**
-* [Affine Transformation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Affine Transformation](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
 * [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/)
 
 **Particles**
