@@ -3,31 +3,28 @@
 * [Home](https://github.com/christian-7/MultiColorSPR/wiki/)
 
 ***
-
 **General**
 * [Installation and Setup](https://github.com/christian-7/MultiColorSPR/wiki/setup)
 * [SPR Software Integration](https://github.com/christian-7/MultiColorSPR/wiki/spr)
-
 ***
 
-**Channel Registration**
-* [Affine](https://github.com/christian-7/MultiColorSPR/wiki/) 
-* [DC](https://github.com/christian-7/MultiColorSPR/wiki/)
+**Image Registration**
+* [Affine Transformation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/)
 
 **Particles**
-* [Segmenter](https://github.com/christian-7/MultiColorSPR/wiki/) 
-* [Filter](https://github.com/christian-7/MultiColorSPR/wiki/)
+* [Particle segmentation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Filter and render](https://github.com/christian-7/MultiColorSPR/wiki/)
 * [Classification](https://github.com/christian-7/MultiColorSPR/wiki/)
 * [2D Avergaging](https://github.com/christian-7/MultiColorSPR/wiki/)
 
 **Volume**
+* [Go to Scipion](https://github.com/christian-7/MultiColorSPR/wiki/) 
 * [Volume Translation](https://github.com/christian-7/MultiColorSPR/wiki/) 
 
-**SPR Simulator**
-* [Volume Translation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+**SMLM Simulator**
 
-
-
-
-
-**Volumes**
+**Help**
+* [Check for updates](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Online documentation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Download example data](https://github.com/christian-7/MultiColorSPR/wiki/) 
