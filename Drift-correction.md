@@ -1,5 +1,7 @@
 Select `Drift correction` from the SPARTAN menu
 
+![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/drift_correct.png)
+
 1. Open both localization files 
 
    **Important**: Keep the channel ordering as previously during image registration. 
