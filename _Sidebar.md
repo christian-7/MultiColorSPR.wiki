@@ -10,7 +10,7 @@
 
 **Image Registration**
 * [Affine Transformation](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
-* [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/)
+* [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
 
 **Particles**
 * [Particle segmentation](https://github.com/christian-7/MultiColorSPR/wiki/) 
