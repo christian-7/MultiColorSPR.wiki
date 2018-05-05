@@ -1,0 +1,24 @@
+Select `Image Registration` from the SPARTAN menu
+
+![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/Transformation_empty.png)
+
+1. Open the reference images ([example data](https://github.com/christian-7/MultiColorSPR/tree/master/example_data)) taken in both emission channels 
+
+The two images are shown in the center display area. 
+
+2. Select particle diameter and apply band pass filter
+3. Localize the particles (filter by selecting a brightness and diameter threshold for both channels)
+4. Show localization histogram (radius of gyration, intenisty) and filter bad localizations
+
+![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/hist_popUp.png)
+
+The identified and filtered localizations are displayed in the top right panel
+
+4. Repeat steps 2-4 until you see a satisfying selection of bead pairs
+5. Calculate transformation
+
+![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/transformation_finished.png)
+
+The target registration error (TRE) is shown as a result. Typically around 10 nm.
+
+6. Save the transformation
