@@ -1,4 +1,4 @@
-Welcome to the MultiColorSPR wiki!
+Welcome to the SPARTAN wiki!
 
 1. Open MatLab and navigate to the cloned SPARTAN folder
 2. type `SPR_head` to open the main Spartan GUI window
