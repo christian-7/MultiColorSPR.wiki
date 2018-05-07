@@ -8,7 +8,7 @@ Welcome to the SPARTAN wiki!
 From here you have access to all the different functionalities from Spartan.
 
 **1. Image registration**
-   - Affine Transformation
+   - LWM Transformation
    - Drift Correction
 
 **2. Particles**
