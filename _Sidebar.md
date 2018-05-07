@@ -13,7 +13,7 @@
 * [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
 
 **Particles**
-* [Particle segmentation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Particle segmentation](https://github.com/christian-7/MultiColorSPR/wiki/Segmentation) 
 * [Filter and render](https://github.com/christian-7/MultiColorSPR/wiki/)
 * [Classification](https://github.com/christian-7/MultiColorSPR/wiki/)
 * [2D Avergaging](https://github.com/christian-7/MultiColorSPR/wiki/)
