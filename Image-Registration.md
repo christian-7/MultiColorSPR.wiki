@@ -1,3 +1,6 @@
+This function corrects image aberrations differently affecting SMLM datasets taken in separate fluorescence emission channels. The correction procedure is divided into two steps, first local wheighted mean transformation is calculated from two images showing fluorescent beads in both respective emission channel. 
+Important: Take images  
+
 Select `Image Registration` from the SPARTAN menu
 
 ![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/Transformation_empty.png)
