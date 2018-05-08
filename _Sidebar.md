@@ -1,4 +1,4 @@
-* [Home](https://github.com/christian-7/MultiColorSPR/wiki/SPARTAN-Documentation)
+* [Home](https://github.com/christian-7/MultiColorSPR/wiki)
 * [Introduction](https://github.com/christian-7/MultiColorSPR/wiki/Introduction)
 * [Installation and Setup](https://github.com/christian-7/MultiColorSPR/wiki/setup)
 * [SPR Software Integration](https://github.com/christian-7/MultiColorSPR/wiki/spr)
