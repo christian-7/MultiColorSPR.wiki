@@ -1,13 +1,8 @@
-**Wiki**
-
 * [Home](https://github.com/christian-7/MultiColorSPR/wiki/SPARTAN-Documentation)
-
-***
-**General**
+* [Introduction](https://github.com/christian-7/MultiColorSPR/wiki/Introduction)
 * [Installation and Setup](https://github.com/christian-7/MultiColorSPR/wiki/setup)
 * [SPR Software Integration](https://github.com/christian-7/MultiColorSPR/wiki/spr)
 ***
-
 **Image Registration**
 * [LWM Transformation](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
 * [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
