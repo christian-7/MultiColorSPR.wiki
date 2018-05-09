@@ -1,30 +1,12 @@
 Welcome to the SPARTAN wiki!
 
-1. Open MatLab and navigate to the cloned SPARTAN folder
-2. type `SPR_head` to open the main Spartan GUI window
+1. To get started open MatLab and navigate to the cloned SPARTAN repository
+2. Type `SPR_head` and open the main Spartan GUI window.
 
 ![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/spartan_head.png)
-***
-From here you have access to all the different functionalities from Spartan.
 
-**1. Image registration**
-   - LWM Transformation
-   - Drift Correction
+From here you have access to the different SPARTAN functions. Please click on the item in the wiki sidebar to view the respective documentation page.  
 
-**2. Particles**
-   - Segmenetation
-   - Filter and Render
-   - Classification
-   - 2D Averaging
+Enjoy using SPARTAN!
 
-**3. Volumes**
-   - Go to Scipion
-   - Volume Translation
-
-**4. SMLM Simulator**
-
-**5. Help**
-   - Check for Updates
-   - Online Documentation
-   - Download Sample Data
- 
+*** 
