@@ -27,6 +27,8 @@ The selected beads are now averaged and the resulting averaged trajectories are 
 
 6. Compare the fiducial centers after spline fit correction
 
+![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/DC_explain.png)
+
 7. Save drift corrected localization files
 
 
