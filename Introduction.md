@@ -1,10 +1,12 @@
 ### Workflow
 
-The provided software generates large dual-color particle libraries from high-throughput SMLM datasets, by performing the following steps: 
+SPARTAN allows to extract dual-color particle libraries from large high-throughput SMLM datasets, by performing the following major steps: 
 
-- channel registration using 1) an affine and  2) a rigid linear translation
-- particle segmentation 
-- particle filtering and image generation
+1. Channel registration using 1) an affine and  2) a rigid linear translation
+2. Particle segmentation 
+3. Particle filtering and image generation
+
+SPARTAN is further equipped with an interface into[Scipion](https://github.com/I2PC/scipion/wiki), an image processing package that allows 3D reconstruction.  
 
 To generte a 3D reconstruction from the input 2D particle library, follow the instructions provided in [SPR from SMLM in Scipion](https://github.com/christian-7/MultiColorSPR/blob/master/SPR%20from%20SMLM%20in%20Scipion.pdf).
 
