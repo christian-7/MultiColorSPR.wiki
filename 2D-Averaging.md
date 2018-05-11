@@ -4,6 +4,7 @@ Select `Particles > 2D Averaging` from the SPARTAN menu.
 
 ### 2D Alignment parameters:
 
+
 **1. imsize:** Image dimensions, assuming a squared image, in pixel. **Important:** Select an image size that is larger than the structure.
 
 **2. zoomfactor:** Zoomed factor of the reconstructed image with respect to the raw data relative to raw data. 
@@ -20,5 +21,7 @@ Select `Particles > 2D Averaging` from the SPARTAN menu.
 
 **8. n_iteration:** Number of alignment iterations.
 
-**Guidelines**: You should start to see good result from iteration 3.  The cross correlation converges
+### Guidelines: 
+
+You should start to see good result from iteration 3.  The cross correlation converges
 after 10 iterations usually.
