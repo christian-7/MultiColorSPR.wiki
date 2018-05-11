@@ -10,7 +10,8 @@
 **Particles**
 * [Particle segmentation](https://github.com/christian-7/MultiColorSPR/wiki/Segmentation) 
 * [Filter and render](https://github.com/christian-7/MultiColorSPR/wiki/)
-* [Classification](https://github.com/christian-7/MultiColorSPR/wiki/)
+* [Manual Classification](https://github.com/christian-7/MultiColorSPR/wiki/)
+* [Train SVN Classifier](https://github.com/christian-7/MultiColorSPR/wiki/)
 * [2D Avergaging](https://github.com/christian-7/MultiColorSPR/wiki/2D-Averaging)
 
 **Volume**
