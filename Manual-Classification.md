@@ -6,7 +6,7 @@ For particle analysis, it can be valuable to sort particles within a localizatio
 2) To identify size and symmetry properties of the imaged structures. 
 * 2D particle averaging is a powerful tool to increase the SNR of a labelled structure as many of those suffer from heterogeneous labelling, a common caveat in fluorescence microscopy. Please see our recent [review](https://www.sciencedirect.com/science/article/pii/S0959440X18300022?via%3Dihub) and publications mentioned therein for a broader introduction into 2D particle averaging.
 
-**Notably:** While the manually classified particles can be used for any further processing step, we use the classified data subset as a so-called _response_ to train machine classifier that are then able to perform the classification autonomously.  
+**Notably:** While the manually classified particles can be used for any further processing step, we use the classified data subset as a so-called _response_ to [train](https://github.com/christian-7/MultiColorSPR/wiki/Train-SVN-Classifier) machine classifier that are then able to perform the particle classification autonomously.  
 
 
 
