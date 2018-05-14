@@ -1,0 +1,1 @@
+Select `Particles > Train SVN Classifier` from the SPARTAN menu.
