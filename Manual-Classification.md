@@ -11,3 +11,7 @@ For single particle analysis, it can be valuable to sort particles within a loca
 Select `Particles > Manual Classification` from the SPARTAN menu.
 
 ![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/manual_class.png)
+
+1. Load a particle dataset. The number of particles will be displayed together with the first particle. 
+
+This module offers the classification into three classes. During the multicolorSPR workflow of centriolar structures, we classify particles into `top view`, `side view` and `unclassified`. These are required for subsequent volume translation,     
