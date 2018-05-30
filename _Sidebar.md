@@ -11,11 +11,11 @@
 * [Particle segmentation](https://github.com/christian-7/MultiColorSPR/wiki/Segmentation) 
 * [Filter and render](https://github.com/christian-7/MultiColorSPR/wiki/Filter-and-Render)
 * [Manual Classification](https://github.com/christian-7/MultiColorSPR/wiki/Manual-Classification)
-* [Train SVN Classifier](https://github.com/christian-7/MultiColorSPR/wiki/)
+* [Train SVN Classifier](https://github.com/christian-7/MultiColorSPR/wiki/Train-SVM-classifier)
 * [2D Averaging](https://github.com/christian-7/MultiColorSPR/wiki/2D-Averaging)
 
 **Volume**
-* [Go to Scipion](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Scipion integration](https://github.com/christian-7/MultiColorSPR/wiki/) 
 * [Volume Translation](https://github.com/christian-7/MultiColorSPR/wiki/) 
 
 **SMLM Simulator**
