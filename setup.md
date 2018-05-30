@@ -34,7 +34,7 @@ clear
 
 This package provides a small MATLAB interface to reconstruction routines provided by Scipion. The purpose of this interface is to conveniently setup and run single and multiparticle reconstruction workflows that are known to work for super-resolution microscopy. There are two options available in this interface. One uses an installation of Scipion that you have already installed yourself; the second uses [Docker](https://www.docker.com/) to download and launch a prebuilt version from DockerHub. If you already have Docker installed, then this will likely be the easiest approach.
 
-## Option 1: Native Scipion installation
+## Option 1: Native Scipion installation (requires Linux)
 
 1. You will need to follow the instructions to download and install Scipion 1.2 as detailed at https://github.com/I2PC/scipion/wiki/How-to-Install. Note that, at the time of this writing in April, 2018, Windows was not a supported operating system for Scipion.
 
@@ -81,7 +81,7 @@ clear
 
 7. In the command window, type `env = utils.SpartanEnv.getEnvironment();`. This returns a structure containing the information you just specified and assigns it to `env`. You can display this information by typing `env` in the command window to print the data to the screen. Importantly, the data stored inside this environment variable should persist, even if `env` is deleted. If you change the values of the structure's fields, the changes will remain until MATLAB is closed and restarted.
 
-## Option 2: Docker image
+## Option 2: Docker image (Linux and Mac)
 
 1. Install Docker for your system by following the instructions [here](https://docs.docker.com/install/). On Linux, ensure that your user account has access to the Docker daemon by adding it to the docker group as described [here](https://docs.docker.com/install/linux/linux-postinstall/).
 
@@ -96,6 +96,32 @@ env.scipionUserDataPath = userData;
 The ScipionUserData folder will live on your host file system so that the data is accessible even when the Docker Scipion container is not running. If you already added this variable to startup.m for a native Scipion install as described above, then you do not need to repeat this step. 
 
 3. Docker should automatically download and launch the Scipion container the next time you launch a Docker-based Scipion workflow. Once downloaded, you will not need to download the image again unless you delete it from your saved Docker images.
+
+### Running Docker in Mac OS X (tested with 10.12.6)
+
+The following steps where found in a [blog post](https://cntnr.io/running-guis-with-docker-on-mac-os-x-a14df6a76efc).
+
+* Install brew for mac 
+
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+* Install socat, a tool that creates a bridge between docker and the mac X window system  
+
+`brew install socat`
+`socat TCP-LISTEN:6000,reuseaddr,fork UNIX-CLIENT:\"$DISPLAY\"`
+
+* Open a new terminal tab. Install and open the Xquartz window system.
+
+`brew install xquartz`
+`open -a Xquartz`
+
+* In the Xquartz > Preferences > Security tab, allow external network access.
+
+* Find your IP address and use it as a display variable for docker
+
+`ifconfig en0` 
+`docker run -e DISPLAY=XXX.XXX.XXX.XXX:0 -it --rm --name test epflbiophys/scipion:1.2`
+
 
 ## What is Scipion?
 
