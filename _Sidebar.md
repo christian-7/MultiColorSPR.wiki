@@ -15,7 +15,7 @@
 * [2D Averaging](https://github.com/christian-7/MultiColorSPR/wiki/2D-Averaging)
 
 **Volume**
-* [Scipion integration](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Scipion integration](https://github.com/christian-7/MultiColorSPR/wiki/Scipion-Integration) 
 * [Volume Translation](https://github.com/christian-7/MultiColorSPR/wiki/) 
 
 **SMLM Simulator**
