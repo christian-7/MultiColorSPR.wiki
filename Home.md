@@ -1,6 +1,6 @@
 Welcome to the SPARTAN wiki!
 
-1. To get started open MatLab and navigate to the cloned SPARTAN repository
+1. To get started, open MatLab and navigate to the cloned SPARTAN repository
 2. Type `SPR_head` and open the main Spartan GUI window.
 
 ![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/spartan_head.png)
