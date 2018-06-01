@@ -6,7 +6,7 @@ Select `STORM Simulator` from the SPARTAN menu.
 
 1. Load the ground truth. X,Y,Z coordinates (nm) in CSV format. 
 2. Select the labelling efficiency, the number of noise molecules and press `Initialize`.
-3. `Preview` will show a randomly oriented particle according to the input values.
+3. `Preview` will show a randomly selected particle according from the initialized particle library.
 
 ![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/sim_preview.png)
 
