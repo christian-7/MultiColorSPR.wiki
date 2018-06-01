@@ -8,6 +8,8 @@ SPARTAN allows to extract dual-color particle libraries from large high-throughp
 
 SPARTAN is further equipped with a number of particle-processing functions as well as an interface into [Scipion](https://github.com/I2PC/scipion/wiki), an image processing package that allows 3D reconstruction.  
 
+![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/Spartan_Github.png)
+
 #### General Information
 
 - For pseudocode and processing instructions, see [Documentation](https://github.com/christian-7/MultiColorSPR/blob/master/Documentation.pdf).
