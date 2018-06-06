@@ -20,6 +20,29 @@ em.ScipionWorkflow.launchDockerManager();
 filename = em.ScipionWorkflow.getVolume(projectName, proteinType, id)
 ```
 
+### Single particle analyses
+
+The purpose of a single particle analysis is to reconstruct a single protein density.
+
+#### Launch a Scipion single particle analysis workflow natively
+
+```
+%% Create and initialize the Scipion wrapper
+%
+dataDir = fullfile('/', 'home', 'laboleb', 'src', 'sparta', 'test_data');
+montageRefPath = fullfile(dataDir, 'Montage_Cep152.tif');
+projectName = 'Test_Project';
+pairedAnalysis = false;
+refLabel = 'Cep152';
+
+swf = em.ScipionWorkflow('native', projectName, pairedAnalysis, ...
+                         montageRefPath, refLabel);
+                  
+%% Launch Scipion with the two-protein workflow
+%
+swf.launchWorkflow();
+```
+
 ### Paired particle analyses
 
 The purpose of a paired particle analysis is to reconstruct two different protein densities, one known as a reference and the other a protein-of-interest (POI). The inputs for this analysis include:
@@ -30,7 +53,7 @@ The purpose of a paired particle analysis is to reconstruct two different protei
 - A label for the reference protein (e.g. Cep152)
 - A label for the POI (e.g. Cep164)
 
-#### Launch a Scipion analysis workflow natively
+#### Launch a Scipion paired analysis workflow natively
 
 ```
 %% Create and initialize the Scipion wrapper
