@@ -67,6 +67,8 @@ userData = fullfile('/', 'path', 'to', 'ScipionUserData');
 env.scipionUserDataPath = userData;
 
 % Project template saved as part of Spartan
+env.scipionSingleTemplate = fullfile(srcPath, '+em', ...
+                                     'scipion_single_workflow.json');
 env.scipionPairedTemplate = fullfile(env.spartanPath, 'functions', '+em', ...
                                      'scipion_paired_workflow.json');
 
