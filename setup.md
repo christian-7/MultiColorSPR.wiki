@@ -183,10 +183,10 @@ env = utils.SpartanEnv.getEnvironment();
 env.spartanPath = spartanPath;
 
 %% Scipion environment variables
-scipionPath = fullfile('/', 'home', 'laboleb', 'apps', 'scipion');
+scipionPath = fullfile('/', 'path', 'to', 'scipion');
 env.scipionPath = scipionPath;
 
-userData = fullfile('/', 'home', 'laboleb', 'ScipionUserData');
+userData = fullfile('/', 'path', 'to', 'ScipionUserData');
 env.scipionUserDataPath = userData;
 env.scipionSingleTemplate = fullfile(srcPath, '+em', ...
                                      'scipion_single_workflow.json');
