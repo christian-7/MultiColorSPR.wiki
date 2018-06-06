@@ -9,7 +9,7 @@ The installation of Spartan consists of downloading the source code and creating
 ```
 %% User configuration
 %
-spartanPath = fullfile('/', 'home', 'laboleb', 'src', 'MultiColorSPR');
+spartanPath = fullfile('/', 'path', 'to', 'spartan');
 srcPath = fullfile(spartanPath, 'functions');
 
 addpath(spartanPath);
