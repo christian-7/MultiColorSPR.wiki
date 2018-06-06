@@ -93,6 +93,22 @@ clear
 % Path to the ScipionUserData folder.
 userData = fullfile('/', 'path', 'to', 'ScipionUserData');
 env.scipionUserDataPath = userData;
+
+% Project template saved as part of Spartan
+env.scipionSingleTemplate = fullfile(srcPath, '+em', ...
+                                     'scipion_single_workflow.json');
+env.scipionPairedTemplate = fullfile(env.spartanPath, 'functions', '+em', ...
+                                     'scipion_paired_workflow.json');
+
+%% Docker environment variables
+
+dockerPath = fullfile('/', 'usr', 'bin', 'docker');
+env.dockerPath = dockerPath;
+
+dockerDisplayServer = '$DISPLAY';
+env.dockerDisplayServer = dockerDisplayServer;
+
+clear
 ```
 
 The ScipionUserData folder will live on your host file system so that the data is accessible even when the Docker Scipion container is not running. If you already added this variable to startup.m for a native Scipion install as described above, then you do not need to repeat this step. 
@@ -157,7 +173,6 @@ env.chimeraScriptsDir = chimeraScriptsPath;
 spartanPath = fullfile('/', 'path', 'to', 'Spartan');
 srcPath = fullfile(spartanPath, 'functions');
 
-
 addpath(spartanPath);
 addpath(srcPath);
 
@@ -168,21 +183,31 @@ env = utils.SpartanEnv.getEnvironment();
 env.spartanPath = spartanPath;
 
 %% Scipion environment variables
-scipionPath = fullfile('/', 'path', 'to', 'scipion');
+scipionPath = fullfile('/', 'home', 'laboleb', 'apps', 'scipion');
 env.scipionPath = scipionPath;
 
-userData = fullfile('/', 'path', 'to', 'ScipionUserData');
+userData = fullfile('/', 'home', 'laboleb', 'ScipionUserData');
 env.scipionUserDataPath = userData;
+env.scipionSingleTemplate = fullfile(srcPath, '+em', ...
+                                     'scipion_single_workflow.json');
 env.scipionPairedTemplate = fullfile(srcPath, '+em', ...
                                      'scipion_paired_workflow.json');
                                  
 %% Chimera environment variables
 
-chimeraPath = fullfile('/', 'path', 'to', 'chimera');
+chimeraPath = fullfile('/', 'usr', 'local', 'Chimera64-1.12');
 env.chimeraPath = chimeraPath;
 
 chimeraScriptsPath = fullfile(spartanPath, 'files', 'python');
 env.chimeraScriptsDir = chimeraScriptsPath;
-                                 
+
+%% Docker environment variables
+
+dockerPath = fullfile('/', 'usr', 'bin', 'docker');
+env.dockerPath = dockerPath;
+
+dockerDisplayServer = '$DISPLAY';
+env.dockerDisplayServer = dockerDisplayServer;
+
 clear
 ```
