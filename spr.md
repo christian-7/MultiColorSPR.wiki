@@ -43,8 +43,8 @@ pairedAnalysis = true;
 refLabel = 'Cep152';
 poiLabel = 'Cep164';
 
-swf = em.ScipionWorkflow(projectName, pairedAnalysis, montageRefPath, ...
-                         refLabel, montagePoiPath, poiLabel);
+swf = em.ScipionWorkflow('native', projectName, pairedAnalysis, ...
+                         montageRefPath, refLabel, montagePoiPath, poiLabel);
                   
 %% Launch Scipion with the two-protein workflow
 %
@@ -66,9 +66,8 @@ pairedAnalysis = true;
 refLabel = 'Cep152';
 poiLabel = 'Cep164';
 
-swf = em.ScipionWorkflow(projectName, pairedAnalysis, montageRefPath, ...
-                         refLabel, montagePoiPath, poiLabel, ...
-                         'scipionSource', 'docker');
+swf = em.ScipionWorkflow('docker', projectName, pairedAnalysis, ...
+                         montageRefPath, refLabel, montagePoiPath, poiLabel);
                   
 %% Launch Scipion with the two-protein workflow
 %
