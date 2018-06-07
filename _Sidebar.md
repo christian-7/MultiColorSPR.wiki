@@ -22,6 +22,6 @@
 * [STORM simulator](https://github.com/christian-7/MultiColorSPR/wiki/STORM-Simulator) 
 
 **Help**
-* [Check for updates](https://github.com/christian-7/MultiColorSPR/wiki/) 
-* [Online documentation](https://github.com/christian-7/MultiColorSPR/wiki/) 
-* [Download example data](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* Check for updates
+* Online documentation 
+* Download example data
