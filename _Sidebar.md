@@ -16,7 +16,7 @@
 
 **Volume**
 * [Scipion integration](https://github.com/christian-7/MultiColorSPR/wiki/Scipion-Integration) 
-* [Volume Translation](https://github.com/christian-7/MultiColorSPR/wiki/) 
+* [Volume Translation](https://github.com/christian-7/MultiColorSPR/wiki/Translate-Volume) 
 
 **SMLM Simulator**
 * [STORM simulator](https://github.com/christian-7/MultiColorSPR/wiki/STORM-Simulator) 
