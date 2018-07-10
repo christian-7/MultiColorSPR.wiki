@@ -12,7 +12,7 @@
 * [Filter and render](https://github.com/christian-7/MultiColorSPR/wiki/Filter-and-Render)
 * [Manual Classification](https://github.com/christian-7/MultiColorSPR/wiki/Manual-Classification)
 * [Train SVM Classifier](https://github.com/christian-7/MultiColorSPR/wiki/Train-SVM-classifier)
-* [2D Averaging](https://github.com/christian-7/MultiColorSPR/wiki/2D-Averaging)
+* [2D Particle Alignment](https://github.com/christian-7/MultiColorSPR/wiki/2D-Particle-Alignment)
 
 **Volume**
 * [Scipion integration](https://github.com/christian-7/MultiColorSPR/wiki/Scipion-Integration) 
