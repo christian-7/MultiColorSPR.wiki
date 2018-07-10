@@ -1,4 +1,4 @@
-2D particle alignment and averaging is a powerful tool to increase the contrast (i.e. the signal to noise) of a labelled structure as many of those suffer from heterogeneous labelling, a common caveat in fluorescence microscopy. Please see our recent [review](https://www.sciencedirect.com/science/article/pii/S0959440X18300022)and publications mentioned therein for a broader introduction into 2D particle averaging.
+2D particle alignment and averaging is a powerful tool to increase the contrast (i.e. the signal to noise) of a labelled structure as many of those suffer from heterogeneous labelling, a common caveat in fluorescence microscopy. Please see our recent [review](https://www.sciencedirect.com/science/article/pii/S0959440X18300022) and publications mentioned therein for a broader introduction into 2D particle averaging.
 
 The 2D particle alignment routine implemented into SPARTAN was developed by Xiaoyu Shi and [Bo Huang](http://huanglab.ucsf.edu/). 
 > Shi, Xiaoyu, et al. "Super-resolution microscopy reveals that disruption of ciliary transition-zone architecture causes Joubert syndrome." Nature Cell Biology Volume 19, 1178–1188 (2017).
