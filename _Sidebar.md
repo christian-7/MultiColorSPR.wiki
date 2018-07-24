@@ -3,7 +3,8 @@
 * [Installation and Setup](https://github.com/christian-7/MultiColorSPR/wiki/setup)
 * [SPR Software Integration](https://github.com/christian-7/MultiColorSPR/wiki/spr)
 ***
-**Image Registration**
+**Localize/Register**
+* [Localize cspline](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
 * [LWM Transformation](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
 * [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
 
