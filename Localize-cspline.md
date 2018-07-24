@@ -1,4 +1,4 @@
-We implemented a recent cspline-based localization routine into SPARTAN. Through GPU processing, the code allows fast and precise localization using experimental point spread functions. 
+We implemented a recently developed cspline-based localization routine into SPARTAN. Through GPU processing, the code allows fast and precise sub-pixel localization using experimental point spread functions. 
 
 The cspline fitter was developed by the [Ries lab](https://www.embl.de/research/units/cbb/ries/index.html) and is available on [GitHub](https://github.com/jries/fit3Dcspline). 
 > Li, Yiming, et al. "Real-time 3D single-molecule localization using experimental point spread functions." _Nature Methods_ 15.5 (2018): 367.
