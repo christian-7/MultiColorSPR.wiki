@@ -5,7 +5,7 @@
 ***
 **Localize/Register**
 * [Localize cspline](https://github.com/christian-7/MultiColorSPR/wiki/Localize-cspline) 
-* [Viewer / RCC](https://github.com/christian-7/MultiColorSPR/wiki/Viewer_RCC) 
+* [Viewer / RCC](https://github.com/christian-7/MultiColorSPR/wiki/Viewer---RCC) 
 * [LWM Transformation](https://github.com/christian-7/MultiColorSPR/wiki/Image-Registration) 
 * [Drift Correction](https://github.com/christian-7/MultiColorSPR/wiki/Drift-correction)
 
