@@ -7,12 +7,13 @@ We implemented a simple viewer to visually check the localization output.
 * The RCC drift correction was developed by the [Huang lab](http://huanglab.ucsf.edu/) and is available via their lab [website](http://huanglab.ucsf.edu/Resources.html). 
 > Wang, Yina, et al. "Localization events-based sample drift correction for localization microscopy with redundant cross-correlation algorithm." _Optics express_ 22.13 (2014): 15982-15991.
 
-Select `Localize/Register > Viewer / RCC` from the SPARTAN menu.
+Select `Localize/Register > Viewer / CC drift correction` from the SPARTAN menu.
 
 ![Locs_Viewer](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/locs_viewer.png)
 
 * Select the input data format and select the localization file. 
-* Perform drift correction using RCC. A new figure will show the detected drift for the xy axis.
+* Select the drift correction method (RCC, DCC, MCC). Default is RCC.
+* Run drift correction. A new figure will show the detected drift for the xy axis.
 
 ![Drift Trajectory](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/drift_traj.png)
 
