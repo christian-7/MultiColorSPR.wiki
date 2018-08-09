@@ -11,9 +11,9 @@ Select `Localize/Register > Viewer / CC drift correction` from the SPARTAN menu.
 
 ![Locs_Viewer](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/locs_viewer.png)
 
-* Select the input data format and select the localization file. 
-* Select the drift correction method (RCC, DCC, MCC). Default is RCC.
-* Run drift correction. A new figure will show the detected drift for the xy axis.
+* Select the input data format and navigate to the localization file. Default format: ThunderStorm. 
+* Select the drift correction method (RCC, DCC, MCC). Default: RCC.
+* Run drift correction. The solver iterations are displayed in the MatLab main window. A new figure will show the detected drift for the xy axis.
 
 ![Drift Trajectory](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/drift_traj.png)
 
