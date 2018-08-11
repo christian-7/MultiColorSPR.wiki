@@ -26,4 +26,4 @@
 **Help**
 * [Check for updates](https://github.com/christian-7/MultiColorSPR/wiki/Updates)
 * [Online documentation](https://github.com/christian-7/MultiColorSPR/wiki)  
-* [Download example data](https://zenodo.org/record/1127010#.WphXaBPwaRs)
+* [Download example data](https://zenodo.org/record/1288783#.W26mSNgzaRs)
