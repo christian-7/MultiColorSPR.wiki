@@ -34,6 +34,25 @@ clear
 
 ![](https://github.com/christian-7/MultiColorSPR/blob/master/documentation/spartan_head.png)
 
+7. **Dependencies**
+ 
+Our software depends on a number of external codes, which are together with their respective licenses provided in the SPARTAN folder functions/dependencies.
+
+1) To detect the beads within Calculate_AffineT_from_Beads.m, we use parts of the [MATLAB Particle Tracking Code repository](http://site.physics.georgetown.edu/matlab/).
+
+2) For DBSCAN, within particle_filter.m, we use an implementation from [Michael Daszykowski](http://www.chemometria.us.edu.pl/download/DBSCAN.M).
+
+3) Within particle_filter.m, during the calculation of the shape descriptors, we use the script [fit_ellipse.m](https://ch.mathworks.com/matlabcentral/fileexchange/3215-fit-ellipse).
+
+4) We use the MATLAB code provided by [Nieuwenhuizen _et al_](ftp://qiftp.tudelft.nl/rieger/outgoing/FRCresolution_software.zip) (_Nat Methods_ 10, 557–562 (2013)) to calculate the resolution using Fourier Ring correlation. 
+
+5) The 2D alignment code was developed by Xiaoyu Shi and Bo Huang and provided to us for use and incorporation into our software. The code is part of the Supplementary Software package and will also be available via the GitHub repository upon acceptance of the manuscript.  
+
+6) The cspline fitter was developed by the [Ries lab](https://www.embl.de/research/units/cbb/ries/index.html) and is available on [GitHub](https://github.com/jries/fit3Dcspline). 
+
+7) The RCC drift correction was developed by the [Huang lab](http://huanglab.ucsf.edu/) and is available via their lab [website](http://huanglab.ucsf.edu/Resources.html). 
+ 
+
 
 # Install Scipion (optional)
 
