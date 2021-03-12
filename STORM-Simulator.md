@@ -1,3 +1,8 @@
+The STORM simulator can be accessed through the SPARTAN software in the [MultiColorSPR](https://github.com/christian-7/MultiColorSPR) repository. A simplified version is provided with the script `simulate_particles_fromGT_1C.mat`. The description below can also be found in the SPARTAN wiki. 
+
+***
+
+
 We provide a simple SMLM particle simulator that generates localization maps from ground truth models. The folder [SMLM simulator](https://github.com/christian-7/MultiColorSPR/tree/master/smlm_simulator) contains all required files as well as a ground truth example. The simulator populates each simulated label with localizations according to measured distributions for photon count, localization precision, as well as on- and off-time 
 
 Select `STORM Simulator` from the SPARTAN menu.
